@@ -1,5 +1,4 @@
-# How does it work?
-As stated above every round you are not a traitor your `weight` increases by a random small amount. As your `weight` grows your chances of becoming traitor grows, though even with a high amount of weight you are not guaranteed to become traitor. To get a better idea of how this works a walkthrough of a round is available below. This process is using the default settings, if certain convars are set you may get bonus weight, for example if you increase the weight for good karma they will get a small amount of extra weight added to the standard amount they get every round.
+Every round your `weight` increases by a random small amount. As your `weight` grows your chances of becoming traitor grows, though even with a high amount of weight you are not guaranteed to become traitor. To get a better idea of how this works a walkthrough of a round is available below. This process is using the default settings, if certain convars are set you may get bonus weight, for example if you increase the weight for good karma they will get a small amount of extra weight added to the standard amount they get every round.
 
 Notes for understanding certain terms:
   1. A *standard amount of weight* is random between 6 and 10.
